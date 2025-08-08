@@ -1,0 +1,13 @@
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0;
+}
+
+.list-item {
+  padding: 8px 12px;
+  background: #ddd;
+  border-radius: 4px;
+}
